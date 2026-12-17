@@ -116,8 +116,8 @@ photos/{slug}/thumbs/{basename}.webp   # 300×300, center crop
 
 Commands:
 
-- `npm run photos:local` — process into `photos-local/`, rewrite `lib/album-photos.json`, no Blob upload.
-- `npm run photos:upload` — same, plus private Blob `put()` (`allowOverwrite: true`).
+- `npm run photos:local -- ceremony` — process into `photos-local/`, rewrite `lib/album-photos.json`, no Blob upload.
+- `npm run photos:upload -- ceremony` — same, plus private Blob `put()` (`allowOverwrite: true`). Loads `.env.local` via `scripts/upload-photos.sh` (album required).
 
 `.gitignore`: `photos-source/`, `photos-local/`. Commit `lib/album-photos.json` after a real upload.
 
