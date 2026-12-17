@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "photos:upload": "tsx scripts/process-photos.ts",
+    "photos:upload": "bash scripts/upload-photos.sh",
     "photos:local": "tsx scripts/process-photos.ts --local"
   },
   "dependencies": {
